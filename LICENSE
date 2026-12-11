@@ -1,0 +1,91 @@
+DOXILO PROPRIETARY SOFTWARE LICENSE
+Premium Edition — December 2026
+
+Copyright (c) 2026 Doxilo ("the Author"). All rights reserved.
+
+1. DEFINITIONS
+   "Software" means this Doxilo application in its entirety: the single-file
+   application (index.html), its service worker (sw.js), its web app manifest
+   (manifest.webmanifest), all icons and artwork (nova-mark.svg, icon-192.png,
+   icon-512.png, maskable-512.png, favicon-32.png), and every embedded script,
+   style, template, database schema and document referenced or contained
+   therein — including the World Chatter layer, the Nova Arcade, the Quiz
+   Arena, the XP Shop and the Master Admin Panel.
+
+2. OWNERSHIP
+   The Software is licensed, not sold. The Author retains all right, title
+   and interest in and to the Software, including all intellectual property
+   rights. No ownership of any kind is transferred to you by this License.
+
+3. GRANT OF LICENSE
+   The Author grants you a limited, non-exclusive, non-transferable,
+   revocable license to install and run the Software for your own personal
+   or internal business use, subject to the terms below.
+
+4. RESTRICTIONS
+   You may NOT:
+   a) copy, reproduce or distribute the Software or any part of it, in whole
+      or in part, in any form;
+   b) sell, sublicense, rent, lease or commercially exploit the Software
+      without a separate written agreement with the Author;
+   c) modify, adapt, translate or create derivative works of the Software;
+   d) reverse engineer, decompile or disassemble the Software, except where
+      such activity is expressly permitted by applicable law;
+   e) remove, alter or obscure any copyright, trademark or proprietary
+      notice contained in the Software;
+   f) use the Software to build a competing product or service.
+
+5. BACKUP COPY
+   You may make one archival backup copy of the Software for your own use,
+   provided all proprietary notices are reproduced on that copy.
+
+6. DATA AND ACCOUNTS
+   The Software connects to a database service configured by its operator.
+   User accounts, XP, progress and chat content belong to their creators;
+   the operator of a deployment is responsible for lawful administration of
+   that data through the included Master Admin Panel.
+
+7. NO WARRANTY
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+   OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+   MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+   NON-INFRINGEMENT. The Author does not warrant that the Software will be
+   uninterrupted, error-free or available at all times.
+
+8. LIMITATION OF LIABILITY
+   TO THE MAXIMUM EXTENT PERMITTED BY LAW, IN NO EVENT SHALL THE AUTHOR BE
+   LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
+   OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
+   WITH THE SOFTWARE OR ITS USE.
+
+9. TERMINATION
+   This License terminates automatically if you breach any of its terms.
+   Upon termination you must stop using the Software and delete all copies
+   in your possession.
+
+10. GOVERNING TERMS
+   This License constitutes the entire agreement between you and the Author
+   concerning the Software. If any provision is held unenforceable, the
+   remainder stays in force. The laws of the jurisdiction in which the
+   Author operates apply to this License.
+
+--------------------------------------------------------------------------------
+ Premium build — authorizing the operation of one production deployment.
+ Any redistribution, cloning or resale of this build is prohibited.
+--------------------------------------------------------------------------------
+
+---
+
+Third-party notices
+
+The following components are used under their own licenses and remain the
+property of their respective owners; they are not covered by the license
+above.
+
+- Google Fonts (Sora, Inter) are loaded from fonts.googleapis.com and remain
+  under the SIL Open Font License 1.1.
+- Firebase (if configured in index.html) is used under its own terms of
+  service. No Firebase credentials are included in this package; the app runs
+  fully in guest/local mode without them.
+- Emoji glyphs used by the Chess board come from the system font and are not
+  redistributed with this project.
